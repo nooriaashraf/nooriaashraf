@@ -1,15 +1,4 @@
-<h1 align="center">Hi 👋, I'm Nooria Ashraf</h1>
-<h3 align="center">A passionate Software Quality Engineer from Pakistan</h3>
 
-- 🔭 I’m currently working on **Different applications**
-
-- 🌱 I’m currently learning **selenium webdriver, Appium with pycharm, cypress**
-
-- 📫 How to reach me **nooriaashraf2@gmail.com**
-
-- 📄 Know about my experiences [https://docs.google.com/document/d/1y19LfESwZntFxbhd6RkLBzQ0gRbAOP155rSt8AeZlmo/edit](https://docs.google.com/document/d/1y19LfESwZntFxbhd6RkLBzQ0gRbAOP155rSt8AeZlmo/edit)
-
-- ⚡ Fun fact **I love exploring new places and sports**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
